@@ -19,7 +19,6 @@ permissions:
 
 jobs:
   docc:
-    uses: KC-2001MS/.github/.github/workflows/swift-docc.yml@main
+    uses: KC-2001MS/.github/.github/workflows/swift-docc.yml@claude/xcode-27
     with:
       targets: WindowLauncher
-      xcode-version: latest
